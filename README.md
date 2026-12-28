@@ -1,9 +1,8 @@
 # E-Procurement — Sistem Pengadaan Elektronik (Swasta)
 
 Sistem pengadaan elektronik perusahaan swasta, terinspirasi LPSE pemerintah:
-registrasi vendor mandiri, penawaran terkunci (sealed bid), aanwijzig, evaluasi
-berjenjang, approval per divisi & nominal, sampai audit trail — dibangun untuk
-16 modul & 9 alur pengadaan sesuai dokumen requirement.
+registrasi vendor mandiri, penawaran terkunci (sealed bid), evaluasi
+berjenjang, approval per divisi & nominal, sampai audit trail
 
 ## Stack
 
